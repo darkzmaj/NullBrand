@@ -40,8 +40,8 @@ NullBrand opens no network connections of its own. It does not check for updates
 - **Documentation:** https://kori.my/docs/nullbrand/
 - **Download:** [GitHub](https://github.com/darkzmaj/NullBrand/releases/latest), [Modrinth](https://modrinth.com/plugin/nullbrand), [SpigotMC](https://www.spigotmc.org/resources/132353/)
 - **Source code:** https://github.com/darkzmaj/NullBrand
-- **Support:** [Discord](https://darkzmaj.eu/discord) and https://kori.my
+- **Support:** [Discord](https://darkzmaj.com/discord) and https://kori.my
 
-[![Join our Discord: darkzmaj.eu/discord](https://kori.my/assets/img/brand/discord-banner.png)](https://darkzmaj.eu/discord)
+[![Join our Discord: darkzmaj.com/discord](https://kori.my/assets/img/brand/discord-banner.png)](https://darkzmaj.com/discord)
 
 Free and open source under the MIT licence. Made by DarkZmaj for KORI Network.
