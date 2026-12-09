@@ -50,7 +50,7 @@ NullBrand answers server list pings with your own MOTD profiles, icon and player
 | --- | --- |
 | `/nb reload` | Reloads `config.yml` and the icons. |
 | `/nb profile <name>` | Shows another profile until the next reload or rotation switch. |
-| `/nb maintenance [on|off]` | Toggles the maintenance profile. |
+| `/nb maintenance [on/off]` | Toggles the maintenance profile. |
 | `/nb fakeplayers <amount>` | Sets the fake player bonus until the next reload. |
 | `/nb status` | Shows platform, profile, maintenance and fake player mode. |
 
