@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/description/banner.png" alt="NullBrand: Controls how your server looks in the Minecraft server list: MOTD, icon, player count and hover text, on a proxy or a single server."></p>
+<p align="center"><img src=".github/description/banner-v2.png" alt="NullBrand: Controls how your server looks in the Minecraft server list: MOTD, icon, player count and hover text, on a proxy or a single server."></p>
 
 <p align="center">
   <a href="https://modrinth.com/plugin/nullbrand"><img src="https://img.shields.io/modrinth/dt/nullbrand?logo=modrinth&label=Modrinth&color=00AF5C" alt=""></a>
@@ -12,7 +12,7 @@
 
 NullBrand answers server list pings with your own MOTD profiles, icon and player count text. You can switch profiles with a command, rotate them on a timer or show a maintenance profile. It is one small jar that runs on Velocity, BungeeCord, Paper, Spigot and Folia, and it only does work when someone pings your server.
 
-![Features](.github/description/h-features.png)
+![Features](.github/description/h-features-v2.png)
 
 - 📝 **MOTD profiles.** Several named profiles; pick the active one with a command.
 - 🎨 **Colours.** `&` codes and hex colours everywhere, plus MiniMessage gradients on Velocity and Paper.
@@ -25,7 +25,7 @@ NullBrand answers server list pings with your own MOTD profiles, icon and player
 
 ![How it works](.github/description/how.png)
 
-![Supported platforms](.github/description/h-platforms.png)
+![Supported platforms](.github/description/h-platforms-v2.png)
 
 | Platform | Versions |
 | --- | --- |
@@ -36,7 +36,7 @@ NullBrand answers server list pings with your own MOTD profiles, icon and player
 
 **Not supported:** servers older than 1.21. NullBrand does not change the F3 debug screen.
 
-![Installation](.github/description/h-install.png)
+![Installation](.github/description/h-install-v2.png)
 
 1. Download `NullBrand-2.0.2.jar` from one of the links below.
 2. Put it in the `plugins` folder of your proxy or server and restart.
@@ -44,7 +44,7 @@ NullBrand answers server list pings with your own MOTD profiles, icon and player
 
 ➡️ Full setup: **[Install guide](https://darkzmaj.com/docs/nullbrand/install/)**
 
-![Commands](.github/description/h-commands.png)
+![Commands](.github/description/h-commands-v2.png)
 
 | Command | What it does |
 | --- | --- |
@@ -56,11 +56,11 @@ NullBrand answers server list pings with your own MOTD profiles, icon and player
 
 🔒 `nullbrand.admin` gives every subcommand; each one also has its own permission, such as `nullbrand.reload`. All commands and permissions: [Commands](https://darkzmaj.com/docs/nullbrand/commands/).
 
-![Privacy](.github/description/h-privacy.png)
+![Privacy](.github/description/h-privacy-v2.png)
 
 NullBrand opens no network connections of its own. It does not check for updates and sends no statistics.
 
-![Links](.github/description/h-links.png)
+![Links](.github/description/h-links-v2.png)
 
 | | |
 | --- | --- |
@@ -70,6 +70,6 @@ NullBrand opens no network connections of its own. It does not check for updates
 | 🐛 **Issues** | [github.com/darkzmaj/NullBrand/issues](https://github.com/darkzmaj/NullBrand/issues) |
 | 💻 **Source code** | [github.com/darkzmaj/NullBrand](https://github.com/darkzmaj/NullBrand) |
 
-[![Need help, found a bug or have an idea? Join our Discord: darkzmaj.com/discord](.github/description/discord.png)](https://darkzmaj.com/discord)
+[![Need help, found a bug or have an idea? Join our Discord: darkzmaj.com/discord](.github/description/discord-v2.png)](https://darkzmaj.com/discord)
 
 <p align="center">Free and open source under the MIT licence. Made by DarkZmaj.</p>
