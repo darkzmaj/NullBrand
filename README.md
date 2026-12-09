@@ -1,47 +1,75 @@
-# NullBrand
+<p align="center"><img src=".github/description/banner.png" alt="NullBrand: Controls how your server looks in the Minecraft server list: MOTD, icon, player count and hover text, on a proxy or a single server."></p>
 
-**Controls how your server looks in the Minecraft server list: MOTD, icon, player count and hover text, on a proxy or a single server.**
+<p align="center">
+  <a href="https://modrinth.com/plugin/nullbrand"><img src="https://img.shields.io/modrinth/dt/nullbrand?logo=modrinth&label=Modrinth&color=00AF5C" alt=""></a>
+  <a href="https://www.spigotmc.org/resources/132353/"><img src="https://img.shields.io/spiget/downloads/132353?logo=spigotmc&label=SpigotMC&color=ED8106" alt=""></a>
+  <a href="https://github.com/darkzmaj/NullBrand/releases/latest"><img src="https://img.shields.io/github/v/release/darkzmaj/NullBrand?logo=github&label=Release&color=24292f" alt=""></a>
+  <a href="https://darkzmaj.com/discord"><img src="https://img.shields.io/badge/Discord-darkzmaj.com%2Fdiscord-5865F2?logo=discord&logoColor=white" alt=""></a>
+  <a href="https://github.com/darkzmaj/NullBrand/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt=""></a>
+</p>
+
+<h3 align="center">Controls how your server looks in the Minecraft server list: MOTD, icon, player count and hover text, on a proxy or a single server.</h3>
 
 NullBrand answers server list pings with your own MOTD profiles, icon and player count text. You can switch profiles with a command, rotate them on a timer or show a maintenance profile. It is one small jar that runs on Velocity, BungeeCord, Paper, Spigot and Folia, and it only does work when someone pings your server.
 
-## Features
+![Features](.github/description/h-features.png)
 
-- **MOTD profiles.** Several named profiles; pick the active one with a command.
-- **Colours.** `&` codes and hex colours everywhere, plus MiniMessage gradients on Velocity and Paper.
-- **Server icon.** A 64 by 64 PNG, set globally or per profile.
-- **Hover text and player count.** Hover lines, an optional fake online count and a custom maximum.
-- **Animations and rotation.** Animated MOTD frames and profiles that switch on a timer.
-- **Maintenance profile.** One command shows a maintenance MOTD. It only changes the server list; it does not block logins.
-- **Ping cooldown.** Repeated pings from one IP within 500 ms are left alone.
-- **Placeholders** such as `%online%`, `%time%` and `%profile%`.
+- 📝 **MOTD profiles.** Several named profiles; pick the active one with a command.
+- 🎨 **Colours.** `&` codes and hex colours everywhere, plus MiniMessage gradients on Velocity and Paper.
+- 🖼️ **Server icon.** A 64 by 64 PNG, set globally or per profile.
+- 👥 **Hover text and player count.** Hover lines, an optional fake online count and a custom maximum.
+- 🎞️ **Animations and rotation.** Animated MOTD frames and profiles that switch on a timer.
+- 🚧 **Maintenance profile.** One command shows a maintenance MOTD. It only changes the server list; it does not block logins.
+- ⏱️ **Ping cooldown.** Repeated pings from one IP within 500 ms are left alone.
+- 🔤 **Placeholders.** Such as `%online%`, `%time%` and `%profile%`.
 
-## Supported platforms
+![How it works](.github/description/how.png)
 
-- **Velocity and Paper:** every feature (tested on Velocity 4.2.0 and Paper 26.3).
-- **BungeeCord:** every feature except MiniMessage (tested on build 2104).
-- **Spigot and Folia:** 1.21 and newer. Folia from 2.0.2. Plain Spigot shows the MOTD, icon and maximum players only, and was not runtime-tested.
-- **Java:** 17 or newer. Current Paper and Velocity need Java 25.
-- **Not supported:** servers older than 1.21. NullBrand does not change the F3 debug screen.
+![Supported platforms](.github/description/h-platforms.png)
 
-## Installation
+| Platform | Versions |
+| --- | --- |
+| **Velocity and Paper** | Every feature (tested on Velocity 4.2.0 and Paper 26.3) |
+| **BungeeCord** | Every feature except MiniMessage (tested on build 2104) |
+| **Spigot and Folia** | 1.21 and newer. Folia from 2.0.2. Plain Spigot shows the MOTD, icon and maximum players only |
+| **Java** | 17 or newer. Current Paper and Velocity need Java 25 |
+
+**Not supported:** servers older than 1.21. NullBrand does not change the F3 debug screen.
+
+![Installation](.github/description/h-install.png)
 
 1. Download `NullBrand-2.0.2.jar` from one of the links below.
 2. Put it in the `plugins` folder of your proxy or server and restart.
 3. Write your MOTD lines in a profile in `config.yml`, then run `/nullbrand reload`.
 
-Full setup: [Install guide](https://kori.my/docs/nullbrand/install/).
+➡️ Full setup: **[Install guide](https://darkzmaj.com/docs/nullbrand/install/)**
 
-## Privacy
+![Commands](.github/description/h-commands.png)
+
+| Command | What it does |
+| --- | --- |
+| `/nb reload` | Reloads `config.yml` and the icons. |
+| `/nb profile <name>` | Shows another profile until the next reload or rotation switch. |
+| `/nb maintenance [on|off]` | Toggles the maintenance profile. |
+| `/nb fakeplayers <amount>` | Sets the fake player bonus until the next reload. |
+| `/nb status` | Shows platform, profile, maintenance and fake player mode. |
+
+🔒 `nullbrand.admin` gives every subcommand; each one also has its own permission, such as `nullbrand.reload`. All commands and permissions: [Commands](https://darkzmaj.com/docs/nullbrand/commands/).
+
+![Privacy](.github/description/h-privacy.png)
 
 NullBrand opens no network connections of its own. It does not check for updates and sends no statistics.
 
-## Links
+![Links](.github/description/h-links.png)
 
-- **Documentation:** https://kori.my/docs/nullbrand/
-- **Download:** [GitHub](https://github.com/darkzmaj/NullBrand/releases/latest), [Modrinth](https://modrinth.com/plugin/nullbrand), [SpigotMC](https://www.spigotmc.org/resources/132353/)
-- **Source code:** https://github.com/darkzmaj/NullBrand
-- **Support:** [Discord](https://darkzmaj.com/discord) and https://kori.my
+| | |
+| --- | --- |
+| 📖 **Documentation** | [darkzmaj.com/docs/nullbrand/](https://darkzmaj.com/docs/nullbrand/) |
+| ⬇️ **Download** | [GitHub](https://github.com/darkzmaj/NullBrand/releases/latest) · [Modrinth](https://modrinth.com/plugin/nullbrand) · [SpigotMC](https://www.spigotmc.org/resources/132353/) |
+| 💬 **Discord** | [darkzmaj.com/discord](https://darkzmaj.com/discord) |
+| 🐛 **Issues** | [github.com/darkzmaj/NullBrand/issues](https://github.com/darkzmaj/NullBrand/issues) |
+| 💻 **Source code** | [github.com/darkzmaj/NullBrand](https://github.com/darkzmaj/NullBrand) |
 
-[![Join our Discord: darkzmaj.com/discord](https://kori.my/assets/img/brand/discord-banner.png)](https://darkzmaj.com/discord)
+[![Need help, found a bug or have an idea? Join our Discord: darkzmaj.com/discord](.github/description/discord.png)](https://darkzmaj.com/discord)
 
-Free and open source under the MIT licence. Made by DarkZmaj for KORI Network.
+<p align="center">Free and open source under the MIT licence. Made by DarkZmaj.</p>
