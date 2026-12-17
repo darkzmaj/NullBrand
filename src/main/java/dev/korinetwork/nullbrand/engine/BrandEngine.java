@@ -161,7 +161,7 @@ public final class BrandEngine {
         Path faviconDir = dataDir.resolve("favicons");
         FaviconStore globalFav = FaviconStore.load(faviconDir, config.getGlobalFaviconName());
         if (!config.getGlobalFaviconName().isEmpty() && !globalFav.hasFavicon()) {
-            log.warn("Global favicon unavailable: use a PNG of 64x64 pixels, at most 1 MiB, inside favicons/.");
+            log.warn("Global favicon \"" + config.getGlobalFaviconName() + "\" unavailable: use a PNG of 64x64 pixels, at most 1 MiB, inside favicons/.");
         }
         ConcurrentHashMap<String, FaviconStore> profileFavicons = new ConcurrentHashMap<>();
         for (Map.Entry<String, MotdProfile> entry : config.getProfiles().entrySet()) {

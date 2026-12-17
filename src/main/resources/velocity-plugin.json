@@ -1,9 +1,0 @@
-﻿{
-  "id": "nullbrand",
-  "name": "NullBrand",
-  "version": "2.0.0",
-  "description": "Premium server-list branding engine — MOTD, favicon, fake players, animations and more.",
-  "authors": ["DarkZmaj"],
-  "main": "dev.korinetwork.nullbrand.NullBrand",
-  "dependencies": []
-}

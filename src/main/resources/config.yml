@@ -1,5 +1,5 @@
 ﻿# =============================================================
-# NullBrand 2.0.0 — Premium Server-List Branding Engine
+# NullBrand — Premium Server-List Branding Engine
 # =============================================================
 # Docs: https://github.com/darkzmaj/NullBrand
 # =============================================================
@@ -12,8 +12,9 @@ motd:
   enabled: true
   # Default active profile
   profile: "default"
-  # Global favicon file (inside /plugins/NullBrand/favicons/)
-  favicon: "logo.png"
+  # Global favicon file (inside /plugins/NullBrand/favicons/), a 64x64 PNG.
+  # Empty means no custom icon. Example: favicon: "logo.png"
+  favicon: ""
 # =============================================================
 # MAINTENANCE MODE
 # =============================================================
@@ -101,9 +102,9 @@ lang:
 # Text supports:
 #   &a, &b, &c...   - legacy color codes
 #   &#RRGGBB         - hex colors (most platforms)
-#   <#RRGGBB>        - hex colors (MiniMessage, Velocity/Paper)
-#   <gradient:#xx:#yy>text</gradient> - gradients (Velocity/Paper)
-#   <rainbow>text</rainbow>           - rainbow (Velocity/Paper)
+#   <#RRGGBB>        - hex colors
+#   <gradient:#xx:#yy>text</gradient> - gradients
+#   <rainbow>text</rainbow>           - rainbow
 # =============================================================
 profiles:
   # Fallback profile (used if active profile is missing)
