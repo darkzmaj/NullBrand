@@ -1,3 +1,10 @@
+# 2.0.3 — 2026-12-17
+
+- Minecraft 26.4.1: built against Paper API 26.4.1 and Velocity API 4.4.1; tested on Paper 26.4.1, Velocity 4.4.1 and the current BungeeCord build.
+- BungeeCord and plain Spigot now render `<gradient>`, `<rainbow>`, named colour and decoration tags as colour codes instead of raw text.
+- The default config no longer points at a missing `logo.png`, so a fresh install starts without a favicon warning; the warning now names the missing file.
+- Remove a stale `velocity-plugin.json` (2.0.0); Velocity metadata comes from the `@Plugin` annotation.
+
 # 2.0.2 — 2026-11-04
 
 - Folia support: the plugin now declares `folia-supported: true`. NullBrand only answers server-list pings and runs its own command, never touching the Bukkit scheduler, worlds or entities, and its shared state is thread-safe, so it runs on Folia unchanged.

@@ -29,8 +29,8 @@ NullBrand answers server list pings with your own MOTD profiles, icon and player
 
 | Platform | Versions |
 | --- | --- |
-| **Velocity and Paper** | Every feature (tested on Velocity 4.2.0 and Paper 26.3) |
-| **BungeeCord** | Every feature except MiniMessage (tested on build 2104) |
+| **Velocity and Paper** | Every feature (tested on Velocity 4.4.1 and Paper 26.4.1) |
+| **BungeeCord** | Every feature. Gradients, rainbow and named colours are turned into colour codes (tested on the current build with Minecraft 26.4.1) |
 | **Spigot and Folia** | 1.21 and newer. Folia from 2.0.2. Plain Spigot shows the MOTD, icon and maximum players only |
 | **Java** | 17 or newer. Current Paper and Velocity need Java 25 |
 
@@ -38,7 +38,7 @@ NullBrand answers server list pings with your own MOTD profiles, icon and player
 
 ![Installation](.github/description/h-install-v2.png)
 
-1. Download `NullBrand-2.0.2.jar` from one of the links below.
+1. Download `NullBrand-2.0.3.jar` from one of the links below.
 2. Put it in the `plugins` folder of your proxy or server and restart.
 3. Write your MOTD lines in a profile in `config.yml`, then run `/nullbrand reload`.
 
